@@ -11,8 +11,8 @@
 ## 客户端
 
 | 项目 | 平台 | 技术栈 | 定位 |
-| --- | --- | --- | --- | --- |
-| 🖥️ [just-did-desktop](https://github.com/just-did/just-did-desktop) | 电脑端 | Qt6 / C++ | 本地记录 + 局域网 HTTP 同步服务 |
-| 📱 [just-did-app](https://github.com/just-did/just-did-app) | 手机端 | Kotlin / Jetpack Compose | 随手记录 + 扫码推送电脑端 |
+| --- | --- | --- | --- |
+| [just-did-desktop](https://github.com/just-did/just-did-desktop) | 电脑端 | Qt6 / C++ | 本地记录 + 局域网 HTTP 同步服务 |
+| [just-did-app](https://github.com/just-did/just-did-app) | 手机端 | Kotlin / Jetpack Compose | 随手记录 + 扫码推送电脑端 |
 
-🌐 门户网站：[just-did](https://just-did.github.io/)
+🌐 门户网站：[just-did.github.io](https://just-did.github.io/)
